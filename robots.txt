@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://timely-hotteok-6dac00.netlify.app/sitemap.xml

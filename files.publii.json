@@ -1,0 +1,192 @@
+[
+    {
+        "path": "404.html",
+        "type": "file",
+        "md5": "8cf9c6cbf901dc77cb646bd9a3454eef"
+    },
+    {
+        "path": "assets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/css",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/css/editor.css",
+        "type": "file",
+        "md5": "4202808df745f2ac7ab250606fa0d272"
+    },
+    {
+        "path": "/assets/css/main.css",
+        "type": "file",
+        "md5": "fa238f48f9a2ab93b0c59a116e831bca"
+    },
+    {
+        "path": "/assets/css/style.css",
+        "type": "file",
+        "md5": "11bee19e86e8eda2cf9a60efd975666d"
+    },
+    {
+        "path": "assets/dynamic",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/js",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/js/scripts.js",
+        "type": "file",
+        "md5": "e9e5c3efbaa696d1490988cf5b30e23b"
+    },
+    {
+        "path": "/assets/js/scripts.min.js",
+        "type": "file",
+        "md5": "700105c316933a8202041b6415abb233"
+    },
+    {
+        "path": "/assets/js/svg-fix.js",
+        "type": "file",
+        "md5": "9b7d020c55e2b4f77ab40c97f88f9ff4"
+    },
+    {
+        "path": "/assets/js/svg-map.js",
+        "type": "file",
+        "md5": "ff4392540fcf4c3d3f5e03806e112816"
+    },
+    {
+        "path": "assets/svg",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/svg/svg-map.svg",
+        "type": "file",
+        "md5": "cf04dfd5c3cc64e0be44692fe7d976a6"
+    },
+    {
+        "path": "authors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/myr",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/myr/index.html",
+        "type": "file",
+        "md5": "1efce3874567af88a1429fe1646ff5cd"
+    },
+    {
+        "path": "feed.json",
+        "type": "file",
+        "md5": "3983ce20bddebda24fe2a83612ad9f40"
+    },
+    {
+        "path": "feed.xml",
+        "type": "file",
+        "md5": "c47b92839bbc4d3b9464b19569db3b84"
+    },
+    {
+        "path": "index.html",
+        "type": "file",
+        "md5": "caf1f74219f8116594bb32ba8b7af63d"
+    },
+    {
+        "path": "learn-quran-online-from-home-a-complete-guide-to-mastering-the-quran-from-the-comfort-of-your-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/learn-quran-online-from-home-a-complete-guide-to-mastering-the-quran-from-the-comfort-of-your-home/index.html",
+        "type": "file",
+        "md5": "49cb4dd90155d2579fe9819de9548f57"
+    },
+    {
+        "path": "learn-quran-online-from-home-a-complete-modern-solution-for-quran-learners-worldwide",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/learn-quran-online-from-home-a-complete-modern-solution-for-quran-learners-worldwide/index.html",
+        "type": "file",
+        "md5": "8e00159f665d99773dda0f2516290442"
+    },
+    {
+        "path": "learn-quran-online-from-home-a-modern-approach-to-spiritual-learning",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/learn-quran-online-from-home-a-modern-approach-to-spiritual-learning/index.html",
+        "type": "file",
+        "md5": "b9e53fd53ee31b1410fada4b5d81294c"
+    },
+    {
+        "path": "media",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/website",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/download-32.jfif",
+        "type": "file",
+        "md5": "8843b9469769cb0ce4a079899c0ac31d"
+    },
+    {
+        "path": "quran-and-arabic-online-your-complete-path-to-master-reading-recitation-and-language-skills-from-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/quran-and-arabic-online-your-complete-path-to-master-reading-recitation-and-language-skills-from-home/index.html",
+        "type": "file",
+        "md5": "b6fe09dacd163993b0bb1f10d0a1e7de"
+    },
+    {
+        "path": "quran-and-arabic-online-your-ultimate-path-to-mastering-quran-and-arabic-from-anywhere",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/quran-and-arabic-online-your-ultimate-path-to-mastering-quran-and-arabic-from-anywhere/index.html",
+        "type": "file",
+        "md5": "daf4b6ff85609f102e30d714ce2dfe1f"
+    },
+    {
+        "path": "robots.txt",
+        "type": "file",
+        "md5": "78c1fcc207a0ac79ae79224ea7c72fbb"
+    },
+    {
+        "path": "sitemap.xml",
+        "type": "file",
+        "md5": "8d975f74ca5cc250f58070f2db93450b"
+    },
+    {
+        "path": "sitemap.xsl",
+        "type": "file",
+        "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "tags",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/index.html",
+        "type": "file",
+        "md5": "3897c2419f2e6ada0fa44d2408d0b43e"
+    }
+]
